@@ -8,13 +8,11 @@
 
 ## The Problem
 
-Solo contractors and freelancers lose money on nearly every job. They eyeball quotes, forget to factor in insurance, tax, vehicle costs, and downtime — then chase unpaid invoices for weeks. Industry surveys show **over 60% of independent tradespeople undercharge** because they price based on gut feel rather than actual cost-of-business math.
-
-Even when the price is right, getting paid is another battle. Clients delay, dispute, or ghost. Traditional escrow services charge steep fees and take days to settle. The result: talented contractors leave the industry or stay trapped in a cycle of underbidding and cash flow stress.
+Independent contractors may underprice work when quotes omit overhead, downtime, taxes and other business costs. Delayed or disputed payments can also create cash-flow problems.
 
 ## The Solution
 
-OneQuote is a conversational AI copilot that turns a plain-English project description into a **profitability-checked quote** — then locks payment into **milestone-based smart contract escrow** on OneChain so both sides are protected.
+OneQuote is a conversational AI copilot that turns a plain-English project description into a **profitability-checked quote** — then locks payment into **milestone-based smart contract escrow** on OneChain to demonstrate a structured payment workflow.
 
 **For contractors**: Describe the job ("bathroom remodel, 5 days, $1,200 in materials"), and the AI generates a line-item quote that accounts for your real overheads — insurance, tools, tax, desired salary, profit margin. You'll see instantly whether the quote is above or below your break-even point before you send it.
 
@@ -244,3 +242,4 @@ See [TRANSACTION_SETUP.md](./TRANSACTION_SETUP.md) for full contract details, ev
 ## Team
 
 Built by Bonk.
+
